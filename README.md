@@ -16,7 +16,7 @@ My name is Marcos Ribeiro. I work as a Software Engineer Worldwide.
 
 
 ### Analytics ⚙️
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=MarcosRibeiroJesus&langs_count=3&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=MarcosRibeiroJesus&langs_count=3&theme=dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=MarcosRibeiroJesus&langs_count=3&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=MarcosRibeiroJesus&langs_count=5&theme=dark)
 
 ![Github Statistics](https://github-stats-extended.vercel.app/api?username=MarcosRibeiroJesus&theme=dark)
 
