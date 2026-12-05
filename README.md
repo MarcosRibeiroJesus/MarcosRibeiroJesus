@@ -31,4 +31,4 @@ My name is Marcos Ribeiro. I work as a Software Engineer Worldwide.
 </p>
 
 ### What about a meeting? 🗓️
-Schedule a Meeting with me on [![WhatsApp](https://img.shields.io/badge/WhatsApp-Schedule%20a%20meeting-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5561992975515?text=Hi%20Marcos!%20Saw%20your%20GitHub%20profile%20and%20wanted%20to%20reach%20out%20about...)
+Schedule a Meeting with me on [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5561992975515?text=Hi%20Marcos!%20Saw%20your%20GitHub%20profile%20and%20wanted%20to%20reach%20out%20about...)
