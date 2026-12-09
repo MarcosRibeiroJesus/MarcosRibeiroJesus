@@ -20,7 +20,7 @@ My name is Marcos Ribeiro. I work as a Software Engineer Worldwide.
 
 ![Github Statistics](https://github-stats-extended.vercel.app/api?username=MarcosRibeiroJesus&theme=dark)
 
-![Github Contributions](https://github-readme-streak-stats.herokuapp.com/?user=MarcosRibeiroJesus&hide_border=true)
+![Github Contributions](https://github-readme-streak-stats.herokuapp.com/?user=MarcosRibeiroJesus&theme=dark&hide_border=true)
 
 ### Let's connect? 🤝
 
